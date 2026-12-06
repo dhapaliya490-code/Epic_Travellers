@@ -7,7 +7,8 @@
   <style>
     .page-hero {
       background: linear-gradient(135deg, rgba(11,19,41,0.9) 0%, rgba(14,165,233,0.75) 100%),
-                  url('../Content/images/img_23.jpg') center/cover no-repeat;
+                  url('../Content/images/img_23.jpg') center no-repeat;
+      background-size: cover;
       padding: 150px 0 90px;
       color: white;
       text-align: center;

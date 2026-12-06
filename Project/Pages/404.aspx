@@ -17,11 +17,6 @@
       font-family: 'Playfair Display', serif;
       font-size: clamp(80px, 15vw, 160px);
       font-weight: 900;
-      background: var(--gradient-primary);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      color: transparent;
       line-height: 1;
     }
   </style>

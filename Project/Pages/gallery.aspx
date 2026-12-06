@@ -11,7 +11,8 @@
     .gallery-hero {
       position: relative;
       background: linear-gradient(135deg, rgba(15, 23, 42, 0.88) 0%, rgba(20, 184, 166, 0.75) 100%),
-                  url('../Content/images/img_31.jpg') center/cover no-repeat;
+                  url('../Content/images/img_31.jpg') center no-repeat;
+      background-size: cover;
       padding: 155px 0 95px;
       color: white;
       text-align: center;
@@ -408,7 +409,7 @@
               <asp:Panel ID="pnlItem" runat="server" CssClass="gallery-masonry-item anim-fade-up" 
                          data-category='<%# Eval("Gallery_Category") %>' 
                          data-index='<%# Container.ItemIndex %>' 
-                         onclick='<%# "openLightboxByIndex(" + Container.ItemIndex + ")" %>'>
+                         onclick="openLightboxByIndex(Number(this.dataset.index))">
                 
                 <asp:Image ID="imgItem" runat="server" ImageUrl='<%# Eval("Gallery_Image") %>' AlternateText='<%# Eval("Gallery_Title") %>' />
                 

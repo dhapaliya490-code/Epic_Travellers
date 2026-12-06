@@ -14,7 +14,8 @@
     .blog-hero {
       position: relative;
       background: linear-gradient(135deg, rgba(15, 23, 42, 0.88) 0%, rgba(13, 148, 136, 0.75) 100%),
-                  url('../Content/images/img_10.jpg') center/cover no-repeat;
+                  url('../Content/images/img_10.jpg') center no-repeat;
+      background-size: cover;
       padding: 160px 0 110px;
       color: white;
       text-align: center;
@@ -807,9 +808,9 @@
                       <asp:Label ID="lblExcerpt" runat="server" CssClass="mag-card-text" Text='<%# Eval("Blog_Excerpt") %>' />
 
                       <asp:Panel ID="pnlTagsRow" runat="server" CssClass="mag-tags-row">
-                        <span class="mag-tag-chip" onclick='<%# "searchTag(\"" + Eval("Blog_Tag1").ToString().Replace("#","") + "\")" %>'><%# Eval("Blog_Tag1") %></span>
-                        <span class="mag-tag-chip" onclick='<%# "searchTag(\"" + Eval("Blog_Tag2").ToString().Replace("#","") + "\")" %>'><%# Eval("Blog_Tag2") %></span>
-                        <span class="mag-tag-chip" onclick='<%# "searchTag(\"" + Eval("Blog_Tag3").ToString().Replace("#","") + "\")" %>'><%# Eval("Blog_Tag3") %></span>
+                        <span class="mag-tag-chip" data-tag='<%# Eval("Blog_Tag1").ToString().Replace("#","") %>' onclick="searchTag(this.dataset.tag)"><%# Eval("Blog_Tag1") %></span>
+                        <span class="mag-tag-chip" data-tag='<%# Eval("Blog_Tag2").ToString().Replace("#","") %>' onclick="searchTag(this.dataset.tag)"><%# Eval("Blog_Tag2") %></span>
+                        <span class="mag-tag-chip" data-tag='<%# Eval("Blog_Tag3").ToString().Replace("#","") %>' onclick="searchTag(this.dataset.tag)"><%# Eval("Blog_Tag3") %></span>
                       </asp:Panel>
 
                       <asp:Panel ID="pnlFooter" runat="server" CssClass="mag-card-footer">

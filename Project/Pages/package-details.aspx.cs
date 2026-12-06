@@ -127,7 +127,7 @@ namespace Epic_Travelers.Pages
                     string bookingCode = "#EPIC-" + new Random().Next(10000, 99999);
                     ViewState["bcode"] = bookingCode;
 
-                    cmd = new SqlCommand("insert into Cart_tbl (Cart_User_Id, Cart_Pkg_Id, Quantity, Travel_Date, Hotel_Choice, Status, Booking_Code, Added_Date) values('" + ViewState["uid"] + "','" + ViewState["pid"] + "','" + ViewState["qty"] + "','" + ViewState["tdate"] + "','" + ViewState["hotel"] + "','Confirmed','" + ViewState["bcode"] + "',GETDATE())", con);
+                    cmd = new SqlCommand("insert into Cart_tbl (Cart_User_Id, Cart_Pkg_Id, Quantity, Travel_Date, Hotel_Choice, Status, Booking_Code, Added_Date) values('" + ViewState["uid"] + "','" + ViewState["pid"] + "','" + ViewState["qty"] + "','" + ViewState["tdate"] + "',N'" + ViewState["hotel"] + "','Confirmed','" + ViewState["bcode"] + "',GETDATE())", con);
                     cmd.ExecuteNonQuery();
 
                     Response.Redirect("dashboard.aspx");

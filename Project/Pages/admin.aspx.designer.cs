@@ -60,6 +60,15 @@ namespace Epic_Travelers.Pages
         protected global::System.Web.UI.WebControls.Literal litTotalBookingsBadge;
 
         /// <summary>
+        /// btnOverviewReport control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.LinkButton btnOverviewReport;
+
+        /// <summary>
         /// litTotalUsers control.
         /// </summary>
         /// <remarks>
@@ -96,6 +105,24 @@ namespace Epic_Travelers.Pages
         protected global::System.Web.UI.WebControls.Literal litAvgRating;
 
         /// <summary>
+        /// CrystalReportViewer3 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::CrystalDecisions.Web.CrystalReportViewer CrystalReportViewer3;
+
+        /// <summary>
+        /// CrystalReportViewer4 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::CrystalDecisions.Web.CrystalReportViewer CrystalReportViewer4;
+
+        /// <summary>
         /// gvRecentBookings control.
         /// </summary>
         /// <remarks>
@@ -103,6 +130,24 @@ namespace Epic_Travelers.Pages
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.GridView gvRecentBookings;
+
+        /// <summary>
+        /// CrystalReportViewer1 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::CrystalDecisions.Web.CrystalReportViewer CrystalReportViewer1;
+
+        /// <summary>
+        /// btnUsersReport control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.LinkButton btnUsersReport;
 
         /// <summary>
         /// gvUsers control.
@@ -114,6 +159,33 @@ namespace Epic_Travelers.Pages
         protected global::System.Web.UI.WebControls.GridView gvUsers;
 
         /// <summary>
+        /// CrystalReportViewer5 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::CrystalDecisions.Web.CrystalReportViewer CrystalReportViewer5;
+
+        /// <summary>
+        /// CrystalReportViewer2 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::CrystalDecisions.Web.CrystalReportViewer CrystalReportViewer2;
+
+        /// <summary>
+        /// btnPackagesReport control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.LinkButton btnPackagesReport;
+
+        /// <summary>
         /// gvPackages control.
         /// </summary>
         /// <remarks>
@@ -123,6 +195,15 @@ namespace Epic_Travelers.Pages
         protected global::System.Web.UI.WebControls.GridView gvPackages;
 
         /// <summary>
+        /// btnDestinationsReport control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.LinkButton btnDestinationsReport;
+
+        /// <summary>
         /// gvDestinations control.
         /// </summary>
         /// <remarks>
@@ -130,6 +211,15 @@ namespace Epic_Travelers.Pages
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.GridView gvDestinations;
+
+        /// <summary>
+        /// btnBookingsReport control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.LinkButton btnBookingsReport;
 
         /// <summary>
         /// gvAllBookings control.

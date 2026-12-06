@@ -90,7 +90,7 @@ namespace Epic_Travelers.Pages
                             string hotel = Session["pending_hotel"] != null ? Session["pending_hotel"].ToString() : "4★ Heritage Deluxe";
                             string bookingCode = "#EPIC-" + new Random().Next(10000, 99999);
 
-                            cmd = new SqlCommand("INSERT INTO Cart_tbl (Cart_User_Id, Cart_Pkg_Id, Quantity, Travel_Date, Hotel_Choice, Status, Booking_Code, Added_Date) VALUES ('"+ uid + "', '"+ pkgId +"', '"+ qty +"', '"+ travelDate +"', '"+ hotel +"', 'Confirmed', '"+ bookingCode +"', GETDATE())", con);
+                            cmd = new SqlCommand("INSERT INTO Cart_tbl (Cart_User_Id, Cart_Pkg_Id, Quantity, Travel_Date, Hotel_Choice, Status, Booking_Code, Added_Date) VALUES ('"+ uid + "', '"+ pkgId +"', '"+ qty +"', '"+ travelDate +"', N'"+ hotel +"', 'Confirmed', '"+ bookingCode +"', GETDATE())", con);
                             cmd.ExecuteNonQuery();
 
                             Session["pending_pkg_id"] = null;

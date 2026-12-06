@@ -471,7 +471,8 @@
       /* Styles for destinations.html */
       #page-destinations .page-hero {
         background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(14, 165, 233, 0.7) 100%),
-          url('../Content/images/img_23.jpg') center/cover;
+          url('../Content/images/img_23.jpg') center no-repeat;
+        background-size: cover;
         padding: 140px 0 80px;
         color: white;
         text-align: center;
@@ -575,7 +576,8 @@
         border-radius: var(--radius-xl);
         position: relative;
         overflow: hidden;
-        background: url('../Content/images/img_22.jpg') center/cover;
+        background: url('../Content/images/img_22.jpg') center no-repeat;
+        background-size: cover;
       }
 
       .simulated-map-overlay {
@@ -637,7 +639,8 @@
       /* Styles for packages.html */
       #page-packages .page-hero {
         background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(20, 184, 166, 0.7) 100%),
-          url('../Content/images/img_45.jpg') center/cover;
+          url('../Content/images/img_45.jpg') center no-repeat;
+        background-size: cover;
         padding: 140px 0 80px;
         color: white;
         text-align: center;
@@ -789,7 +792,8 @@
       /* Styles for about.html */
       #page-about .page-hero {
         background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(14, 165, 233, 0.7) 100%),
-          url('../Content/images/img_23.jpg') center/cover;
+          url('../Content/images/img_23.jpg') center no-repeat;
+        background-size: cover;
         padding: 140px 0 80px;
         color: white;
         text-align: center;
@@ -823,7 +827,8 @@
       /* Styles for blog.html */
       #page-blog .page-hero {
         background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(14, 165, 233, 0.7) 100%),
-          url('../Content/images/img_10.jpg') center/cover;
+          url('../Content/images/img_10.jpg') center no-repeat;
+        background-size: cover;
         padding: 140px 0 80px;
         color: white;
         text-align: center;
@@ -857,7 +862,8 @@
       /* Styles for gallery.html */
       #page-gallery .page-hero {
         background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(20, 184, 166, 0.7) 100%),
-          url('../Content/images/img_31.jpg') center/cover;
+          url('../Content/images/img_31.jpg') center no-repeat;
+        background-size: cover;
         padding: 140px 0 80px;
         color: white;
         text-align: center;
@@ -952,7 +958,8 @@
       /* Styles for contact.html */
       #page-contact .page-hero {
         background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(14, 165, 233, 0.7) 100%),
-          url('../Content/images/img_23.jpg') center/cover;
+          url('../Content/images/img_23.jpg') center no-repeat;
+        background-size: cover;
         padding: 140px 0 80px;
         color: white;
         text-align: center;
@@ -1163,11 +1170,6 @@
         font-family: 'Playfair Display', serif;
         font-size: clamp(80px, 15vw, 160px);
         font-weight: 900;
-        background: var(--gradient-primary);
-        -webkit-background-clip: text;
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-        color: transparent;
       }
     </style>
   </asp:Content>
@@ -1356,7 +1358,8 @@
                 <ItemTemplate>
                   <asp:Panel ID="pnlDestCard" runat="server" CssClass="destination-card anim-fade-up" 
                              data-category='<%# Eval("Dest_Region") + " " + Eval("Dest_SearchKeywords") %>' 
-                             onclick='<%# "window.location.href=\"" + Eval("Dest_PackageUrl") + "\"" %>'>
+                             data-url='<%# Eval("Dest_PackageUrl") %>' 
+                             onclick="window.location.href=this.dataset.url">
                     
                     <asp:Image ID="imgDest" runat="server" ImageUrl='<%# Eval("Dest_Image") %>' AlternateText='<%# Eval("Dest_Name") %>' />
                     <asp:Panel ID="pnlOverlay" runat="server" CssClass="destination-card-overlay" aria-hidden="true"></asp:Panel>
@@ -1368,7 +1371,11 @@
                     </asp:Panel>
 
                     <asp:LinkButton ID="btnWishlist" runat="server" CssClass="destination-card-wishlist wishlist-btn" 
-                                    OnClientClick='<%# "event.stopPropagation(); toggleDestWishlist(this, \"" + Eval("Dest_Name") + "\", \"&#8377;" + Eval("Dest_Price", "{0:N0}") + "\", \"" + Eval("Dest_Image") + "\", \"" + Eval("Dest_PackageUrl") + "\"); return false;" %>' 
+                                    data-name='<%# Eval("Dest_Name") %>' 
+                                    data-price='<%# "\u20B9" + Eval("Dest_Price", "{0:N0}") %>' 
+                                    data-image='<%# Eval("Dest_Image") %>' 
+                                    data-url='<%# Eval("Dest_PackageUrl") %>' 
+                                    OnClientClick="event.stopPropagation(); toggleDestWishlist(this, this.dataset.name, this.dataset.price, this.dataset.image, this.dataset.url); return false;" 
                                     aria-label="Add to wishlist">
                       <i class="fa-regular fa-heart" aria-hidden="true"></i>
                     </asp:LinkButton>
@@ -1383,7 +1390,7 @@
 
                       <asp:Panel ID="pnlMeta" runat="server" CssClass="destination-meta">
                         <asp:Panel ID="pnlPrice" runat="server" CssClass="destination-price" style="font-size:13px; color:rgba(255,255,255,0.85);">
-                          From <strong style="font-size:18px; color:#38BDF8;"><asp:Label ID="lblPrice" runat="server" Text='<%# "&#8377;" + Eval("Dest_Price", "{0:N0}") %>' /></strong>/person
+                          From <strong style="font-size:18px; color:#38BDF8;">&#8377;<asp:Label ID="lblPrice" runat="server" Text='<%# Eval("Dest_Price", "{0:N0}") %>' /></strong>/person
                         </asp:Panel>
                         
                         <asp:Panel ID="pnlRating" runat="server" CssClass="destination-rating" style="font-weight:700; color:#F59E0B;">
@@ -1493,7 +1500,7 @@
                     <asp:Panel ID="pnlPkgFooter" runat="server" CssClass="package-card-footer">
                       <asp:Panel ID="pnlPkgPrice" runat="server" CssClass="package-price">
                         <small>Starting from</small>
-                        <strong data-price-inr='<%# Eval("Pkg_Price") %>'><asp:Label ID="lblPrice" runat="server" Text='<%# "&#8377;" + Eval("Pkg_Price", "{0:N0}") %>' /></strong>
+                        <strong data-price-inr='<%# Eval("Pkg_Price") %>'>&#8377;<asp:Label ID="lblPrice" runat="server" Text='<%# Eval("Pkg_Price", "{0:N0}") %>' /></strong>
                         <span style="font-size:12px; color:var(--text-muted);">/person</span>
                       </asp:Panel>
                       <asp:LinkButton ID="btnBookNow" runat="server" CssClass="btn btn-primary btn-sm" CommandName="cmd_book" CommandArgument='<%# Eval("Pkg_DetailsUrl") %>'>Book Now</asp:LinkButton>
@@ -3908,7 +3915,7 @@
                       <p style="font-size:13px; color:rgba(255,255,255,0.7); max-width:320px;">Block C, Inner Circle,
                         New Delhi 110001, India</p>
                       <div
-                        style="margin-top:16px; font-size:12px; color:var(--primary-light); background:rgba(14, 165, 233, 0.15); padding:6px 16px; border-radius:var(--radius-full<i class="fa-solid fa-location-dot" style="margin-right:4px;"></i> Offline Map View &bull; Coordinates: 28.6301&deg; N, 77.2167&deg; E</div>
+                        style="margin-top:16px; font-size:12px; color:var(--primary-light); background:rgba(14, 165, 233, 0.15); padding:6px 16px; border-radius:var(--radius-full);"><i class="fa-solid fa-location-dot" style="margin-right:4px;"></i> Offline Map View &bull; Coordinates: 28.6301&deg; N, 77.2167&deg; E</div>
                     </div>
                   </div>
                 </div>

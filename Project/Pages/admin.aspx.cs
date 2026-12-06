@@ -5,6 +5,10 @@ using System.Data.SqlClient;//For Connection
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
+using CrystalDecisions.CrystalReports.Engine;
+using CrystalDecisions.Shared;
+using CrystalDecisions.Web.Design;
+
 
 namespace Epic_Travelers.Pages
 {
@@ -24,6 +28,9 @@ namespace Epic_Travelers.Pages
             con = new SqlConnection(s);
             con.Open();
         }
+
+        private CrystalDecisions.CrystalReports.Engine.ReportDocument cr = new ReportDocument();
+        static string Crypath = "";
 
         protected void Page_Load(object sender, EventArgs e)
         {
@@ -473,7 +480,7 @@ namespace Epic_Travelers.Pages
                 string status = ddlStatus != null ? ddlStatus.SelectedValue.Replace("'", "''") : "Confirmed";
 
                 getcon();
-                cmd = new SqlCommand("update Cart_tbl set Quantity = '" + qty + "', Travel_Date = '" + travelDate + "', Hotel_Choice = '" + hotel + "', Status = '" + status + "' where Cart_Id = '" + cartId + "'", con);
+                cmd = new SqlCommand("update Cart_tbl set Quantity = '" + qty + "', Travel_Date = '" + travelDate + "', Hotel_Choice = N'" + hotel + "', Status = '" + status + "' where Cart_Id = '" + cartId + "'", con);
                 cmd.ExecuteNonQuery();
 
                 gvAllBookings.EditIndex = -1;
@@ -703,6 +710,94 @@ namespace Epic_Travelers.Pages
             Session["isAdmin"] = null;
             Session["userRole"] = null;
             Response.Redirect("~/Pages/logout.aspx");
+        }
+
+        protected void btnOverviewReport_Click(object sender, EventArgs e)
+        {
+            getcon();
+            da = new SqlDataAdapter("SELECT c.Booking_Code,ISNULL(u.[Full Name], 'Traveler') AS FullName, ISNULL(p.Pkg_Title, 'Custom Itinerary') AS Pkg_Title,ISNULL(c.Travel_Date, 'Flexible') AS Travel_Date,ISNULL(c.Quantity, 1) AS Quantity,(ISNULL(p.Pkg_Price, 25000) * ISNULL(c.Quantity, 1)) AS TotalPrice,ISNULL(c.Status, 'Confirmed') AS Status FROM Cart_tbl c LEFT JOIN user_tbl u ON c.Cart_User_Id = u.Id LEFT JOIN Package_tbl p ON c.Cart_Pkg_Id = p.Pkg_Id ORDER BY c.Cart_Id DESC", con);
+            ds = new DataSet();
+            da.Fill(ds);
+            string s = Server.MapPath("~/data_overview.xml");
+            ds.WriteXmlSchema(s);
+
+
+            string path = Server.MapPath("~/Pages/Overview.rpt");
+            cr.Load(path);
+            cr.SetDataSource(ds.Tables[0]);
+            cr.Refresh();
+            CrystalReportViewer1.ReportSource = cr;
+            cr.ExportToHttpResponse(ExportFormatType.PortableDocFormat, Response, true, "Overview");
+        }
+
+        protected void btnUsersReport_Click(object sender, EventArgs e)
+        {
+            getcon();
+            da = new SqlDataAdapter("SELECT Id, [Full Name], Email FROM user_tbl ORDER BY Id DESC", con);
+            ds = new DataSet();
+            da.Fill(ds);
+            string s = Server.MapPath("~/data_users.xml");
+            ds.WriteXmlSchema(s);
+
+            string path = Server.MapPath("~/Pages/Users.rpt");
+            cr.Load(path);
+            cr.SetDataSource(ds.Tables[0]);
+            cr.Refresh();
+            CrystalReportViewer2.ReportSource = cr;
+            cr.ExportToHttpResponse(ExportFormatType.PortableDocFormat, Response, true, "Users");
+        }
+
+        protected void btnPackagesReport_Click(object sender, EventArgs e)
+        {
+            getcon();
+            da = new SqlDataAdapter("SELECT Pkg_Id, Pkg_Title, Pkg_Location, Pkg_Duration, Pkg_Price, Pkg_Rating, Pkg_Reviews FROM Package_tbl ORDER BY Pkg_Id ASC", con);
+            ds = new DataSet();
+            da.Fill(ds);
+            string s = Server.MapPath("~/data_packages.xml");
+            ds.WriteXmlSchema(s);
+
+
+            string path = Server.MapPath("~/Pages/Packages.rpt");
+            cr.Load(path);
+            cr.SetDataSource(ds.Tables[0]);
+            cr.Refresh();
+            CrystalReportViewer3.ReportSource = cr;
+            cr.ExportToHttpResponse(ExportFormatType.PortableDocFormat, Response, true, "Packages");
+        }
+
+        protected void btnDestinationsReport_Click(object sender, EventArgs e)
+        {
+            getcon();
+            da = new SqlDataAdapter("SELECT Dest_Id, Dest_Name, Dest_Location, Dest_Region, Dest_Price, Dest_Rating, Dest_Reviews FROM Destination_tbl ORDER BY Dest_Id ASC", con);
+            ds = new DataSet();
+            da.Fill(ds);
+            string s = Server.MapPath("~/data_destinations.xml");
+            ds.WriteXmlSchema(s);
+
+
+            string path = Server.MapPath("~/Pages/Destinations.rpt");
+            cr.Load(path);
+            cr.SetDataSource(ds.Tables[0]);
+            cr.Refresh();
+            CrystalReportViewer4.ReportSource = cr;
+            cr.ExportToHttpResponse(ExportFormatType.PortableDocFormat, Response, true, "Destinations");
+        }
+
+        protected void btnBookingsReport_Click(object sender, EventArgs e)
+        {
+            getcon();
+            da = new SqlDataAdapter("SELECT c.Booking_Code,ISNULL(u.[Full Name], 'Traveler') AS FullName,ISNULL(u.Email, 'N/A') AS Email,ISNULL(p.Pkg_Title, 'Custom Tour') AS Pkg_Title,ISNULL(c.Quantity, 1) AS Quantity,ISNULL(c.Travel_Date, 'Flexible') AS Travel_Date,ISNULL(c.Hotel_Choice, 'Standard') AS Hotel_Choice,(ISNULL(p.Pkg_Price, 25000) * ISNULL(c.Quantity, 1)) AS TotalPrice,ISNULL(c.Status, 'Confirmed') AS Status FROM Cart_tbl c LEFT JOIN user_tbl u ON c.Cart_User_Id = u.Id LEFT JOIN Package_tbl p ON c.Cart_Pkg_Id = p.Pkg_Id ORDER BY c.Cart_Id DESC", con);
+            ds = new DataSet();
+            da.Fill(ds);
+            string s = Server.MapPath("~/data_bookings.xml");
+            ds.WriteXmlSchema(s);
+
+            string path = Server.MapPath("~/Pages/Bookings.rpt");
+            cr.Load(path);
+            cr.SetDataSource(ds.Tables[0]);
+            cr.Refresh();
+            CrystalReportViewer5.ReportSource = cr;
+            cr.ExportToHttpResponse(ExportFormatType.PortableDocFormat, Response, true, "Bookings");
         }
     }
 }
