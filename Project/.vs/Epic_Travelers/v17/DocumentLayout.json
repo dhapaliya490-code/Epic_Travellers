@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\pages\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\pages\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|d:\\asp_templates\\main_new\\epic_travellers.1 - copy\\webformsready\\pages\\admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -39,10 +47,6 @@
       "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\destinations.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\pages\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\pages\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
@@ -59,10 +63,6 @@
       "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\destinations.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\pages\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\pages\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{8B574C3B-764E-4952-B962-9D9B91A4F444}|Epic_Travelers.csproj|solutionrelative:pages\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     }
@@ -74,11 +74,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "admin.aspx",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\admin.aspx",
               "RelativeDocumentMoniker": "Pages\\admin.aspx",
@@ -86,12 +86,11 @@
               "RelativeToolTip": "Pages\\admin.aspx",
               "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-10-29T14:20:46.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-29T14:20:46.276Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "admin.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\admin.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\admin.aspx.cs",
@@ -104,7 +103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "index.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\index.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\index.aspx.cs",
@@ -112,12 +111,11 @@
               "RelativeToolTip": "Pages\\index.aspx.cs",
               "ViewState": "AgIAAA4AAAAAvem0KCYhwDwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-15T05:54:43.216Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-15T05:54:43.216Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "index.aspx",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\index.aspx",
               "RelativeDocumentMoniker": "Pages\\index.aspx",
@@ -125,12 +123,11 @@
               "RelativeToolTip": "Pages\\index.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-10-14T11:24:52.802Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T11:24:52.802Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "dashboard.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\dashboard.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\dashboard.aspx.cs",
@@ -138,12 +135,11 @@
               "RelativeToolTip": "Pages\\dashboard.aspx.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-15T02:16:48.009Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-15T02:16:48.009Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "dashboard.aspx",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\dashboard.aspx",
               "RelativeDocumentMoniker": "Pages\\dashboard.aspx",
@@ -151,12 +147,11 @@
               "RelativeToolTip": "Pages\\dashboard.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-10-14T06:20:26.24Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T06:20:26.24Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "package-details.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\package-details.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\package-details.aspx.cs",
@@ -164,12 +159,11 @@
               "RelativeToolTip": "Pages\\package-details.aspx.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-14T05:48:56.828Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T05:48:56.828Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "package-details.aspx",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\package-details.aspx",
               "RelativeDocumentMoniker": "Pages\\package-details.aspx",
@@ -177,12 +171,11 @@
               "RelativeToolTip": "Pages\\package-details.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-10-14T05:45:57.828Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T05:45:57.828Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "packages.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\packages.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\packages.aspx.cs",
@@ -190,12 +183,11 @@
               "RelativeToolTip": "Pages\\packages.aspx.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-14T01:56:10.141Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T01:56:10.141Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "packages.aspx",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\packages.aspx",
               "RelativeDocumentMoniker": "Pages\\packages.aspx",
@@ -203,12 +195,11 @@
               "RelativeToolTip": "Pages\\packages.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-10-14T01:55:14.339Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T01:55:14.339Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "destinations.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\destinations.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\destinations.aspx.cs",
@@ -216,12 +207,11 @@
               "RelativeToolTip": "Pages\\destinations.aspx.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-12T05:21:30.126Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-12T05:21:30.126Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "destinations.aspx",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\destinations.aspx",
               "RelativeDocumentMoniker": "Pages\\destinations.aspx",
@@ -229,12 +219,11 @@
               "RelativeToolTip": "Pages\\destinations.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-10-12T05:21:08.612Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-12T05:21:08.612Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "login.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\login.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\login.aspx.cs",
@@ -242,8 +231,7 @@
               "RelativeToolTip": "Pages\\login.aspx.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-10T16:40:36.456Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-10T16:40:36.456Z"
             },
             {
               "$type": "Document",
@@ -255,25 +243,24 @@
               "RelativeToolTip": "Pages\\login.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-09-10T16:40:30.798Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-10T16:40:30.798Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 0,
               "Title": "register.aspx.cs",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\register.aspx.cs",
               "RelativeDocumentMoniker": "Pages\\register.aspx.cs",
               "ToolTip": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\register.aspx.cs",
               "RelativeToolTip": "Pages\\register.aspx.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwC4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-10T16:40:24.764Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 1,
               "Title": "register.aspx",
               "DocumentMoniker": "D:\\ASP_Templates\\Main_new\\Epic_Travellers.1 - Copy\\WebFormsReady\\Pages\\register.aspx",
               "RelativeDocumentMoniker": "Pages\\register.aspx",

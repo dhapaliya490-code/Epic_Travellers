@@ -84,46 +84,6 @@
       <div class="text-center mt-24" style="font-size:14px; color:var(--text-secondary);">
         Already have an account? <a href="/Pages/login.aspx" style="color:var(--primary); font-weight:600;">Sign In</a>
       </div>
-
-        <br />
-        <br />
-        <br />
-
-        <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False" OnRowCommand="GridView1_RowCommand">
-            <Columns>
-                <asp:TemplateField HeaderText="ID">
-                    <ItemTemplate>
-
-                        <asp:Label ID="Label3" runat="server" Text='<%# Eval("Id") %>'></asp:Label>
-
-                    </ItemTemplate>
-                </asp:TemplateField>
-                <asp:TemplateField HeaderText="Full Name">
-                    <ItemTemplate>
-
-                        <asp:Label ID="Label1" runat="server" Text='<%# Eval("Full Name") %>'></asp:Label>
-
-                    </ItemTemplate>
-                </asp:TemplateField>
-                <asp:TemplateField HeaderText="Email">
-                    <ItemTemplate>
-
-                        <asp:Label ID="Label2" runat="server" Text='<%# Eval("Email") %>'></asp:Label>
-
-                    </ItemTemplate>
-                </asp:TemplateField>
-                <asp:TemplateField HeaderText="Edit">
-                    <ItemTemplate>
-                        <asp:LinkButton ID="LinkButton2" runat="server" CommandArgument='<%# Eval("Id") %>' CommandName="cmd_edt">Edit</asp:LinkButton>
-                    </ItemTemplate>
-                </asp:TemplateField>
-                <asp:TemplateField HeaderText="Delete">
-                    <ItemTemplate>
-                        <asp:LinkButton ID="LinkButton1" runat="server" CommandArgument='<%# Eval("Id") %>' CommandName="cmd_dlt">Delete</asp:LinkButton>
-                    </ItemTemplate>
-                </asp:TemplateField>
-            </Columns>
-        </asp:GridView>
     </div>
   </div>
 </asp:Content>
